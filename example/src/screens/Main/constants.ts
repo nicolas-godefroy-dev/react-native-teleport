@@ -81,4 +81,10 @@ export const examples: Example[] = [
     info: ScreenNames.TRAVEL_EXPLORE,
     icons: "🏝️",
   },
+  {
+    title: "Rich Text Editor",
+    testID: "rich_text_editor",
+    info: ScreenNames.RICH_TEXT_EDITOR,
+    icons: "📝",
+  },
 ];
